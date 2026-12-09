@@ -3,36 +3,36 @@
   "channel": "stable",
   "platforms": {
     "win32-x64": {
-      "version": "0.12.143",
-      "downloadUrl": "https://github.com/corezoid/simulator-desktop-releases/releases/download/desktop-v0.12.143/SimulatorDesktop-Setup-win-x64.exe",
+      "version": "0.12.144",
+      "downloadUrl": "https://github.com/corezoid/simulator-desktop-releases/releases/download/desktop-v0.12.144/SimulatorDesktop-Setup-win-x64.exe",
       "stableDownloadUrl": "https://github.com/corezoid/simulator-desktop-releases/releases/latest/download/SimulatorDesktop-Setup-win-x64.exe",
-      "bytes": 630396688,
-      "sha256": "b516bb33d3a3b9e53afc4cf65239891250d11f0a50edb253f6291ddfba6f8551",
+      "bytes": 630393176,
+      "sha256": "c02636e8908b65d13c05e71567376a64002e583cb656e8ffad492afc5e6f8819",
       "signature": null,
       "installers": {
         "exe": {
           "name": "SimulatorDesktop-Setup-win-x64.exe",
-          "url": "https://github.com/corezoid/simulator-desktop-releases/releases/download/desktop-v0.12.143/SimulatorDesktop-Setup-win-x64.exe",
+          "url": "https://github.com/corezoid/simulator-desktop-releases/releases/download/desktop-v0.12.144/SimulatorDesktop-Setup-win-x64.exe",
           "stableUrl": "https://github.com/corezoid/simulator-desktop-releases/releases/latest/download/SimulatorDesktop-Setup-win-x64.exe",
-          "bytes": 630396688,
-          "sha256": "b516bb33d3a3b9e53afc4cf65239891250d11f0a50edb253f6291ddfba6f8551"
+          "bytes": 630393176,
+          "sha256": "c02636e8908b65d13c05e71567376a64002e583cb656e8ffad492afc5e6f8819"
         }
       }
     },
     "win32-arm64": {
-      "version": "0.12.143",
-      "downloadUrl": "https://github.com/corezoid/simulator-desktop-releases/releases/download/desktop-v0.12.143/SimulatorDesktop-Setup-win-arm64.exe",
+      "version": "0.12.144",
+      "downloadUrl": "https://github.com/corezoid/simulator-desktop-releases/releases/download/desktop-v0.12.144/SimulatorDesktop-Setup-win-arm64.exe",
       "stableDownloadUrl": "https://github.com/corezoid/simulator-desktop-releases/releases/latest/download/SimulatorDesktop-Setup-win-arm64.exe",
-      "bytes": 162553016,
-      "sha256": "bd3a0375b5d59a297537d64c14062f4562f9cc291dea368331032212a5fb46c6",
+      "bytes": 162547848,
+      "sha256": "c6c87d3e8df7406d9e26845aac207a6dace400cb919bc48a48b325f3e003e693",
       "signature": null,
       "installers": {
         "exe": {
           "name": "SimulatorDesktop-Setup-win-arm64.exe",
-          "url": "https://github.com/corezoid/simulator-desktop-releases/releases/download/desktop-v0.12.143/SimulatorDesktop-Setup-win-arm64.exe",
+          "url": "https://github.com/corezoid/simulator-desktop-releases/releases/download/desktop-v0.12.144/SimulatorDesktop-Setup-win-arm64.exe",
           "stableUrl": "https://github.com/corezoid/simulator-desktop-releases/releases/latest/download/SimulatorDesktop-Setup-win-arm64.exe",
-          "bytes": 162553016,
-          "sha256": "bd3a0375b5d59a297537d64c14062f4562f9cc291dea368331032212a5fb46c6"
+          "bytes": 162547848,
+          "sha256": "c6c87d3e8df7406d9e26845aac207a6dace400cb919bc48a48b325f3e003e693"
         }
       }
     },
@@ -135,5 +135,5 @@
   },
   "latestVersion": "0.12.144",
   "notesUrl": "https://github.com/corezoid/simulator-desktop-releases/releases/tag/desktop-v0.12.144",
-  "publishedAt": "2026-12-09T16:29:56Z"
+  "publishedAt": "2026-12-09T16:38:06Z"
 }
