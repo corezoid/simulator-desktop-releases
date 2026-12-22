@@ -3,6 +3,442 @@
   "bundles": [
     {
       "schema": 1,
+      "bundleId": "af5102609c2bb784-linux-amd64",
+      "imageSetSha256": "af5102609c2bb784ff4cbf87c3a4de5082168dd4018bf98cd7c8eaf38148a823",
+      "arch": "amd64",
+      "status": "live",
+      "publishedAt": "2026-12-22T20:37:59Z",
+      "images": [
+        "hub.corezoid.com/public/graphinstaller:1.7.1-desktop",
+        "hub.corezoid.com/public/mw-init-tools:1.0.0",
+        "hub.corezoid.com/public/postgres-postgis:17-alpine3.21-1-pgvector",
+        "hub.corezoid.com/simulator/account-auth:3.34.0",
+        "hub.corezoid.com/simulator/account-frontend:3.34.0",
+        "hub.corezoid.com/simulator/account-workspace:3.34.0",
+        "hub.corezoid.com/simulator/actorizer_cdc:fa45cb58",
+        "hub.corezoid.com/simulator/apigw-apigw:1.10.1",
+        "hub.corezoid.com/simulator/conf_agent_admin:2.6.3",
+        "hub.corezoid.com/simulator/conf_agent_server:3.0.1",
+        "hub.corezoid.com/simulator/conveyor-worker:6.0.0.2",
+        "hub.corezoid.com/simulator/conveyor_adm_web:6.13.0",
+        "hub.corezoid.com/simulator/conveyor_api:9.0.0.1",
+        "hub.corezoid.com/simulator/conveyor_api_multipart:3.10.0.1",
+        "hub.corezoid.com/simulator/ctrl-control-tasks:2.93.0",
+        "hub.corezoid.com/simulator/ctrl-frontend:5.190.0",
+        "hub.corezoid.com/simulator/ctrl-realtime:3.19.0",
+        "hub.corezoid.com/simulator/ctrl-server:5.190.0",
+        "hub.corezoid.com/simulator/ctrl-sim-api:0.16.0",
+        "hub.corezoid.com/simulator/ctrl-widget:v1.109.0",
+        "hub.corezoid.com/simulator/dbcall:2.6.1",
+        "hub.corezoid.com/simulator/gitcall:2.12.2",
+        "hub.corezoid.com/simulator/http-worker:5.0.0.1",
+        "hub.corezoid.com/simulator/pg_schema:6.13.0",
+        "hub.corezoid.com/simulator/postgresql-client:16.8",
+        "hub.corezoid.com/simulator/postgresql-client@sha256:1ddf6e7c79fb1dc399ba8ffeeec72d31d79e90933ec528886de2d4572363ae5e",
+        "hub.corezoid.com/simulator/simulator-connect:1.0.7",
+        "hub.corezoid.com/simulator/usercode:9.3.1"
+      ],
+      "parts": [
+        {
+          "ref": "hub.corezoid.com/public/graphinstaller:1.7.1-desktop",
+          "name": "hub.corezoid.com_public_graphinstaller_1.7.1-desktop.tar",
+          "bytes": 21872640,
+          "sha256": "1069955c000c4b80f4f17e901c7c5d115c3f3bb96887c1c701ba9b6e56b08ed8",
+          "https": {
+            "url": "https://github.com/corezoid/simulator-desktop-releases/releases/download/components-af5102609c2bb784-linux-amd64/hub.corezoid.com_public_graphinstaller_1.7.1-desktop.tar"
+          },
+          "torrent": {
+            "url": "https://github.com/corezoid/simulator-desktop-releases/releases/download/components-af5102609c2bb784-linux-amd64/hub.corezoid.com_public_graphinstaller_1.7.1-desktop.tar.torrent",
+            "name": "hub.corezoid.com_public_graphinstaller_1.7.1-desktop.tar.torrent",
+            "available": true
+          }
+        },
+        {
+          "ref": "hub.corezoid.com/public/mw-init-tools:1.0.0",
+          "name": "hub.corezoid.com_public_mw-init-tools_1.0.0.tar",
+          "bytes": 675840,
+          "sha256": "78393beb75697b5e73998c6965aba26f31e618487607c36fbbfd80384d287561",
+          "https": {
+            "url": "https://github.com/corezoid/simulator-desktop-releases/releases/download/components-af5102609c2bb784-linux-amd64/hub.corezoid.com_public_mw-init-tools_1.0.0.tar"
+          },
+          "torrent": {
+            "url": "https://github.com/corezoid/simulator-desktop-releases/releases/download/components-af5102609c2bb784-linux-amd64/hub.corezoid.com_public_mw-init-tools_1.0.0.tar.torrent",
+            "name": "hub.corezoid.com_public_mw-init-tools_1.0.0.tar.torrent",
+            "available": true
+          }
+        },
+        {
+          "ref": "hub.corezoid.com/public/postgres-postgis:17-alpine3.21-1-pgvector",
+          "name": "hub.corezoid.com_public_postgres-postgis_17-alpine3.21-1-pgvector.tar",
+          "bytes": 185845760,
+          "sha256": "b061698ef628f54aa92cd1274a1f6edd11bfe1366b0a1681a0ac631c2b483505",
+          "https": {
+            "url": "https://github.com/corezoid/simulator-desktop-releases/releases/download/components-af5102609c2bb784-linux-amd64/hub.corezoid.com_public_postgres-postgis_17-alpine3.21-1-pgvector.tar"
+          },
+          "torrent": {
+            "url": "https://github.com/corezoid/simulator-desktop-releases/releases/download/components-af5102609c2bb784-linux-amd64/hub.corezoid.com_public_postgres-postgis_17-alpine3.21-1-pgvector.tar.torrent",
+            "name": "hub.corezoid.com_public_postgres-postgis_17-alpine3.21-1-pgvector.tar.torrent",
+            "available": true
+          }
+        },
+        {
+          "ref": "hub.corezoid.com/simulator/account-auth:3.34.0",
+          "name": "hub.corezoid.com_simulator_account-auth_3.34.0.tar",
+          "bytes": 67072000,
+          "sha256": "cc68e146a14aad7dae9761ff18d182674e62c4c997506d5b6040d65fbeaa5933",
+          "https": {
+            "url": "https://github.com/corezoid/simulator-desktop-releases/releases/download/components-af5102609c2bb784-linux-amd64/hub.corezoid.com_simulator_account-auth_3.34.0.tar"
+          },
+          "torrent": {
+            "url": "https://github.com/corezoid/simulator-desktop-releases/releases/download/components-af5102609c2bb784-linux-amd64/hub.corezoid.com_simulator_account-auth_3.34.0.tar.torrent",
+            "name": "hub.corezoid.com_simulator_account-auth_3.34.0.tar.torrent",
+            "available": true
+          }
+        },
+        {
+          "ref": "hub.corezoid.com/simulator/account-frontend:3.34.0",
+          "name": "hub.corezoid.com_simulator_account-frontend_3.34.0.tar",
+          "bytes": 33699840,
+          "sha256": "64d78cbc3966c8ef306ed7388a2f6a807ecaad13700495dd9f6d745b06d8f328",
+          "https": {
+            "url": "https://github.com/corezoid/simulator-desktop-releases/releases/download/components-af5102609c2bb784-linux-amd64/hub.corezoid.com_simulator_account-frontend_3.34.0.tar"
+          },
+          "torrent": {
+            "url": "https://github.com/corezoid/simulator-desktop-releases/releases/download/components-af5102609c2bb784-linux-amd64/hub.corezoid.com_simulator_account-frontend_3.34.0.tar.torrent",
+            "name": "hub.corezoid.com_simulator_account-frontend_3.34.0.tar.torrent",
+            "available": true
+          }
+        },
+        {
+          "ref": "hub.corezoid.com/simulator/account-workspace:3.34.0",
+          "name": "hub.corezoid.com_simulator_account-workspace_3.34.0.tar",
+          "bytes": 119664640,
+          "sha256": "c9c27f3524799df8a0d0926a495a98aef2681d98b29d9c684903916fb736449d",
+          "https": {
+            "url": "https://github.com/corezoid/simulator-desktop-releases/releases/download/components-af5102609c2bb784-linux-amd64/hub.corezoid.com_simulator_account-workspace_3.34.0.tar"
+          },
+          "torrent": {
+            "url": "https://github.com/corezoid/simulator-desktop-releases/releases/download/components-af5102609c2bb784-linux-amd64/hub.corezoid.com_simulator_account-workspace_3.34.0.tar.torrent",
+            "name": "hub.corezoid.com_simulator_account-workspace_3.34.0.tar.torrent",
+            "available": true
+          }
+        },
+        {
+          "ref": "hub.corezoid.com/simulator/actorizer_cdc:fa45cb58",
+          "name": "hub.corezoid.com_simulator_actorizer_cdc_fa45cb58.tar",
+          "bytes": 15216640,
+          "sha256": "58aa39fcfd110789341450f5e431886bc94dd34f913e7323551fc47f2f6133ef",
+          "https": {
+            "url": "https://github.com/corezoid/simulator-desktop-releases/releases/download/components-af5102609c2bb784-linux-amd64/hub.corezoid.com_simulator_actorizer_cdc_fa45cb58.tar"
+          },
+          "torrent": {
+            "url": "https://github.com/corezoid/simulator-desktop-releases/releases/download/components-af5102609c2bb784-linux-amd64/hub.corezoid.com_simulator_actorizer_cdc_fa45cb58.tar.torrent",
+            "name": "hub.corezoid.com_simulator_actorizer_cdc_fa45cb58.tar.torrent",
+            "available": true
+          }
+        },
+        {
+          "ref": "hub.corezoid.com/simulator/apigw-apigw:1.10.1",
+          "name": "hub.corezoid.com_simulator_apigw-apigw_1.10.1.tar",
+          "bytes": 9410560,
+          "sha256": "54d34e5d8930073d8191579b1ef3d1025e7f89daa377e9545ae3a3349376c896",
+          "https": {
+            "url": "https://github.com/corezoid/simulator-desktop-releases/releases/download/components-af5102609c2bb784-linux-amd64/hub.corezoid.com_simulator_apigw-apigw_1.10.1.tar"
+          },
+          "torrent": {
+            "url": "https://github.com/corezoid/simulator-desktop-releases/releases/download/components-af5102609c2bb784-linux-amd64/hub.corezoid.com_simulator_apigw-apigw_1.10.1.tar.torrent",
+            "name": "hub.corezoid.com_simulator_apigw-apigw_1.10.1.tar.torrent",
+            "available": true
+          }
+        },
+        {
+          "ref": "hub.corezoid.com/simulator/conf_agent_admin:2.6.3",
+          "name": "hub.corezoid.com_simulator_conf_agent_admin_2.6.3.tar",
+          "bytes": 25313280,
+          "sha256": "1d58cd023e67d1d63a60c3dbfe04f271f793f4d698d01e1cf0846f6724435a6b",
+          "https": {
+            "url": "https://github.com/corezoid/simulator-desktop-releases/releases/download/components-af5102609c2bb784-linux-amd64/hub.corezoid.com_simulator_conf_agent_admin_2.6.3.tar"
+          },
+          "torrent": {
+            "url": "https://github.com/corezoid/simulator-desktop-releases/releases/download/components-af5102609c2bb784-linux-amd64/hub.corezoid.com_simulator_conf_agent_admin_2.6.3.tar.torrent",
+            "name": "hub.corezoid.com_simulator_conf_agent_admin_2.6.3.tar.torrent",
+            "available": true
+          }
+        },
+        {
+          "ref": "hub.corezoid.com/simulator/conf_agent_server:3.0.1",
+          "name": "hub.corezoid.com_simulator_conf_agent_server_3.0.1.tar",
+          "bytes": 31621120,
+          "sha256": "0972a7f855be7c20557eb8d8cc90c3f2935fc0082099197e6b6cebef5a8b2f7a",
+          "https": {
+            "url": "https://github.com/corezoid/simulator-desktop-releases/releases/download/components-af5102609c2bb784-linux-amd64/hub.corezoid.com_simulator_conf_agent_server_3.0.1.tar"
+          },
+          "torrent": {
+            "url": "https://github.com/corezoid/simulator-desktop-releases/releases/download/components-af5102609c2bb784-linux-amd64/hub.corezoid.com_simulator_conf_agent_server_3.0.1.tar.torrent",
+            "name": "hub.corezoid.com_simulator_conf_agent_server_3.0.1.tar.torrent",
+            "available": true
+          }
+        },
+        {
+          "ref": "hub.corezoid.com/simulator/conveyor-worker:6.0.0.2",
+          "name": "hub.corezoid.com_simulator_conveyor-worker_6.0.0.2.tar",
+          "bytes": 48701440,
+          "sha256": "e534990daad25b210384b481b8e4aa054031b34942225afc46ae666071d79be0",
+          "https": {
+            "url": "https://github.com/corezoid/simulator-desktop-releases/releases/download/components-af5102609c2bb784-linux-amd64/hub.corezoid.com_simulator_conveyor-worker_6.0.0.2.tar"
+          },
+          "torrent": {
+            "url": "https://github.com/corezoid/simulator-desktop-releases/releases/download/components-af5102609c2bb784-linux-amd64/hub.corezoid.com_simulator_conveyor-worker_6.0.0.2.tar.torrent",
+            "name": "hub.corezoid.com_simulator_conveyor-worker_6.0.0.2.tar.torrent",
+            "available": true
+          }
+        },
+        {
+          "ref": "hub.corezoid.com/simulator/conveyor_adm_web:6.13.0",
+          "name": "hub.corezoid.com_simulator_conveyor_adm_web_6.13.0.tar",
+          "bytes": 34058240,
+          "sha256": "2eb6255ffed697eb0147310917890abab4c3a81a6cf1ae0fa545d317033afa25",
+          "https": {
+            "url": "https://github.com/corezoid/simulator-desktop-releases/releases/download/components-af5102609c2bb784-linux-amd64/hub.corezoid.com_simulator_conveyor_adm_web_6.13.0.tar"
+          },
+          "torrent": {
+            "url": "https://github.com/corezoid/simulator-desktop-releases/releases/download/components-af5102609c2bb784-linux-amd64/hub.corezoid.com_simulator_conveyor_adm_web_6.13.0.tar.torrent",
+            "name": "hub.corezoid.com_simulator_conveyor_adm_web_6.13.0.tar.torrent",
+            "available": true
+          }
+        },
+        {
+          "ref": "hub.corezoid.com/simulator/conveyor_api:9.0.0.1",
+          "name": "hub.corezoid.com_simulator_conveyor_api_9.0.0.1.tar",
+          "bytes": 50247680,
+          "sha256": "0f91e95d4ea75d3c05058b8cde9b22f958d03bd2a96e1fa6723a52510422ef8d",
+          "https": {
+            "url": "https://github.com/corezoid/simulator-desktop-releases/releases/download/components-af5102609c2bb784-linux-amd64/hub.corezoid.com_simulator_conveyor_api_9.0.0.1.tar"
+          },
+          "torrent": {
+            "url": "https://github.com/corezoid/simulator-desktop-releases/releases/download/components-af5102609c2bb784-linux-amd64/hub.corezoid.com_simulator_conveyor_api_9.0.0.1.tar.torrent",
+            "name": "hub.corezoid.com_simulator_conveyor_api_9.0.0.1.tar.torrent",
+            "available": true
+          }
+        },
+        {
+          "ref": "hub.corezoid.com/simulator/conveyor_api_multipart:3.10.0.1",
+          "name": "hub.corezoid.com_simulator_conveyor_api_multipart_3.10.0.1.tar",
+          "bytes": 38922240,
+          "sha256": "5f67ea79a6c38a7eebf018fa8785af382e017267d1d2bac5add2e34763316129",
+          "https": {
+            "url": "https://github.com/corezoid/simulator-desktop-releases/releases/download/components-af5102609c2bb784-linux-amd64/hub.corezoid.com_simulator_conveyor_api_multipart_3.10.0.1.tar"
+          },
+          "torrent": {
+            "url": "https://github.com/corezoid/simulator-desktop-releases/releases/download/components-af5102609c2bb784-linux-amd64/hub.corezoid.com_simulator_conveyor_api_multipart_3.10.0.1.tar.torrent",
+            "name": "hub.corezoid.com_simulator_conveyor_api_multipart_3.10.0.1.tar.torrent",
+            "available": true
+          }
+        },
+        {
+          "ref": "hub.corezoid.com/simulator/ctrl-control-tasks:2.93.0",
+          "name": "hub.corezoid.com_simulator_ctrl-control-tasks_2.93.0.tar",
+          "bytes": 20756480,
+          "sha256": "c2d540185adb70564c7466ddb106ef02f8822d66ec5e38764dd0565519afcbf3",
+          "https": {
+            "url": "https://github.com/corezoid/simulator-desktop-releases/releases/download/components-af5102609c2bb784-linux-amd64/hub.corezoid.com_simulator_ctrl-control-tasks_2.93.0.tar"
+          },
+          "torrent": {
+            "url": "https://github.com/corezoid/simulator-desktop-releases/releases/download/components-af5102609c2bb784-linux-amd64/hub.corezoid.com_simulator_ctrl-control-tasks_2.93.0.tar.torrent",
+            "name": "hub.corezoid.com_simulator_ctrl-control-tasks_2.93.0.tar.torrent",
+            "available": true
+          }
+        },
+        {
+          "ref": "hub.corezoid.com/simulator/ctrl-frontend:5.190.0",
+          "name": "hub.corezoid.com_simulator_ctrl-frontend_5.190.0.tar",
+          "bytes": 55951360,
+          "sha256": "156fc9ea699dd4f50c5f536e99856645b04172726901ee519f6e25b4fc2b7282",
+          "https": {
+            "url": "https://github.com/corezoid/simulator-desktop-releases/releases/download/components-af5102609c2bb784-linux-amd64/hub.corezoid.com_simulator_ctrl-frontend_5.190.0.tar"
+          },
+          "torrent": {
+            "url": "https://github.com/corezoid/simulator-desktop-releases/releases/download/components-af5102609c2bb784-linux-amd64/hub.corezoid.com_simulator_ctrl-frontend_5.190.0.tar.torrent",
+            "name": "hub.corezoid.com_simulator_ctrl-frontend_5.190.0.tar.torrent",
+            "available": true
+          }
+        },
+        {
+          "ref": "hub.corezoid.com/simulator/ctrl-realtime:3.19.0",
+          "name": "hub.corezoid.com_simulator_ctrl-realtime_3.19.0.tar",
+          "bytes": 23705600,
+          "sha256": "f5123c551a52c2abb4d0775e1608e68e1d4b6d6926c80fbddc202e1c92abf6ef",
+          "https": {
+            "url": "https://github.com/corezoid/simulator-desktop-releases/releases/download/components-af5102609c2bb784-linux-amd64/hub.corezoid.com_simulator_ctrl-realtime_3.19.0.tar"
+          },
+          "torrent": {
+            "url": "https://github.com/corezoid/simulator-desktop-releases/releases/download/components-af5102609c2bb784-linux-amd64/hub.corezoid.com_simulator_ctrl-realtime_3.19.0.tar.torrent",
+            "name": "hub.corezoid.com_simulator_ctrl-realtime_3.19.0.tar.torrent",
+            "available": true
+          }
+        },
+        {
+          "ref": "hub.corezoid.com/simulator/ctrl-server:5.190.0",
+          "name": "hub.corezoid.com_simulator_ctrl-server_5.190.0.tar",
+          "bytes": 212264960,
+          "sha256": "c2abcb8ad94c144c4ed70c7c4f14a0911b2da450c8f97a7942a54af6af7cc84e",
+          "https": {
+            "url": "https://github.com/corezoid/simulator-desktop-releases/releases/download/components-af5102609c2bb784-linux-amd64/hub.corezoid.com_simulator_ctrl-server_5.190.0.tar"
+          },
+          "torrent": {
+            "url": "https://github.com/corezoid/simulator-desktop-releases/releases/download/components-af5102609c2bb784-linux-amd64/hub.corezoid.com_simulator_ctrl-server_5.190.0.tar.torrent",
+            "name": "hub.corezoid.com_simulator_ctrl-server_5.190.0.tar.torrent",
+            "available": true
+          }
+        },
+        {
+          "ref": "hub.corezoid.com/simulator/ctrl-sim-api:0.16.0",
+          "name": "hub.corezoid.com_simulator_ctrl-sim-api_0.16.0.tar",
+          "bytes": 31569920,
+          "sha256": "e48c70545d1fac437bb0ed11c43b6536cbe7438152530df87bfd8da63a059f89",
+          "https": {
+            "url": "https://github.com/corezoid/simulator-desktop-releases/releases/download/components-af5102609c2bb784-linux-amd64/hub.corezoid.com_simulator_ctrl-sim-api_0.16.0.tar"
+          },
+          "torrent": {
+            "url": "https://github.com/corezoid/simulator-desktop-releases/releases/download/components-af5102609c2bb784-linux-amd64/hub.corezoid.com_simulator_ctrl-sim-api_0.16.0.tar.torrent",
+            "name": "hub.corezoid.com_simulator_ctrl-sim-api_0.16.0.tar.torrent",
+            "available": true
+          }
+        },
+        {
+          "ref": "hub.corezoid.com/simulator/ctrl-widget:v1.109.0",
+          "name": "hub.corezoid.com_simulator_ctrl-widget_v1.109.0.tar",
+          "bytes": 24586240,
+          "sha256": "ba2a76dc67f5691d5eb3d8c8cb861eaa560ab1f842a0346d2f747df69f9b08f4",
+          "https": {
+            "url": "https://github.com/corezoid/simulator-desktop-releases/releases/download/components-af5102609c2bb784-linux-amd64/hub.corezoid.com_simulator_ctrl-widget_v1.109.0.tar"
+          },
+          "torrent": {
+            "url": "https://github.com/corezoid/simulator-desktop-releases/releases/download/components-af5102609c2bb784-linux-amd64/hub.corezoid.com_simulator_ctrl-widget_v1.109.0.tar.torrent",
+            "name": "hub.corezoid.com_simulator_ctrl-widget_v1.109.0.tar.torrent",
+            "available": true
+          }
+        },
+        {
+          "ref": "hub.corezoid.com/simulator/dbcall:2.6.1",
+          "name": "hub.corezoid.com_simulator_dbcall_2.6.1.tar",
+          "bytes": 19169280,
+          "sha256": "0fb6d3229769faf0834334322da22b0d9c2e023c4c2cc018cbe5a9962a2011e4",
+          "https": {
+            "url": "https://github.com/corezoid/simulator-desktop-releases/releases/download/components-af5102609c2bb784-linux-amd64/hub.corezoid.com_simulator_dbcall_2.6.1.tar"
+          },
+          "torrent": {
+            "url": "https://github.com/corezoid/simulator-desktop-releases/releases/download/components-af5102609c2bb784-linux-amd64/hub.corezoid.com_simulator_dbcall_2.6.1.tar.torrent",
+            "name": "hub.corezoid.com_simulator_dbcall_2.6.1.tar.torrent",
+            "available": true
+          }
+        },
+        {
+          "ref": "hub.corezoid.com/simulator/gitcall:2.12.2",
+          "name": "hub.corezoid.com_simulator_gitcall_2.12.2.tar",
+          "bytes": 34027520,
+          "sha256": "1799e93a2f10ea8f0682e9f2ccd72768977eefbaf1a54a63909fb2f2eabb9391",
+          "https": {
+            "url": "https://github.com/corezoid/simulator-desktop-releases/releases/download/components-af5102609c2bb784-linux-amd64/hub.corezoid.com_simulator_gitcall_2.12.2.tar"
+          },
+          "torrent": {
+            "url": "https://github.com/corezoid/simulator-desktop-releases/releases/download/components-af5102609c2bb784-linux-amd64/hub.corezoid.com_simulator_gitcall_2.12.2.tar.torrent",
+            "name": "hub.corezoid.com_simulator_gitcall_2.12.2.tar.torrent",
+            "available": true
+          }
+        },
+        {
+          "ref": "hub.corezoid.com/simulator/http-worker:5.0.0.1",
+          "name": "hub.corezoid.com_simulator_http-worker_5.0.0.1.tar",
+          "bytes": 33433600,
+          "sha256": "bcd96319bb9135121c61c9cc35d6c5e34831b13a7c6a3c034236c80d0c470089",
+          "https": {
+            "url": "https://github.com/corezoid/simulator-desktop-releases/releases/download/components-af5102609c2bb784-linux-amd64/hub.corezoid.com_simulator_http-worker_5.0.0.1.tar"
+          },
+          "torrent": {
+            "url": "https://github.com/corezoid/simulator-desktop-releases/releases/download/components-af5102609c2bb784-linux-amd64/hub.corezoid.com_simulator_http-worker_5.0.0.1.tar.torrent",
+            "name": "hub.corezoid.com_simulator_http-worker_5.0.0.1.tar.torrent",
+            "available": true
+          }
+        },
+        {
+          "ref": "hub.corezoid.com/simulator/pg_schema:6.13.0",
+          "name": "hub.corezoid.com_simulator_pg_schema_6.13.0.tar",
+          "bytes": 14264320,
+          "sha256": "231e363cbb8877447de184f50e018b29c522d7123977a03e4cb0511093b1e5d7",
+          "https": {
+            "url": "https://github.com/corezoid/simulator-desktop-releases/releases/download/components-af5102609c2bb784-linux-amd64/hub.corezoid.com_simulator_pg_schema_6.13.0.tar"
+          },
+          "torrent": {
+            "url": "https://github.com/corezoid/simulator-desktop-releases/releases/download/components-af5102609c2bb784-linux-amd64/hub.corezoid.com_simulator_pg_schema_6.13.0.tar.torrent",
+            "name": "hub.corezoid.com_simulator_pg_schema_6.13.0.tar.torrent",
+            "available": true
+          }
+        },
+        {
+          "ref": "hub.corezoid.com/simulator/postgresql-client:16.8",
+          "name": "hub.corezoid.com_simulator_postgresql-client_16.8.tar",
+          "bytes": 7854080,
+          "sha256": "b92f17784d4eb854bd4562dd2b0c96aadcb3b2a53eee6b7483c2796f3684e8c3",
+          "https": {
+            "url": "https://github.com/corezoid/simulator-desktop-releases/releases/download/components-af5102609c2bb784-linux-amd64/hub.corezoid.com_simulator_postgresql-client_16.8.tar"
+          },
+          "torrent": {
+            "url": "https://github.com/corezoid/simulator-desktop-releases/releases/download/components-af5102609c2bb784-linux-amd64/hub.corezoid.com_simulator_postgresql-client_16.8.tar.torrent",
+            "name": "hub.corezoid.com_simulator_postgresql-client_16.8.tar.torrent",
+            "available": true
+          }
+        },
+        {
+          "ref": "hub.corezoid.com/simulator/postgresql-client@sha256:1ddf6e7c79fb1dc399ba8ffeeec72d31d79e90933ec528886de2d4572363ae5e",
+          "name": "hub.corezoid.com_simulator_postgresql-client_sha256_1ddf6e7c79fb1dc399ba8ffeeec72d31d79e90933ec528886de2d4572363ae5e.tar",
+          "bytes": 10496000,
+          "sha256": "abbd6382bb11088c97c7a0e914f14ef5b6235610e05a2f0ca6daa48a1430e9d7",
+          "https": {
+            "url": "https://github.com/corezoid/simulator-desktop-releases/releases/download/components-af5102609c2bb784-linux-amd64/hub.corezoid.com_simulator_postgresql-client_sha256_1ddf6e7c79fb1dc399ba8ffeeec72d31d79e90933ec528886de2d4572363ae5e.tar"
+          },
+          "torrent": {
+            "url": "https://github.com/corezoid/simulator-desktop-releases/releases/download/components-af5102609c2bb784-linux-amd64/hub.corezoid.com_simulator_postgresql-client_sha256_1ddf6e7c79fb1dc399ba8ffeeec72d31d79e90933ec528886de2d4572363ae5e.tar.torrent",
+            "name": "hub.corezoid.com_simulator_postgresql-client_sha256_1ddf6e7c79fb1dc399ba8ffeeec72d31d79e90933ec528886de2d4572363ae5e.tar.torrent",
+            "available": true
+          }
+        },
+        {
+          "ref": "hub.corezoid.com/simulator/simulator-connect:1.0.7",
+          "name": "hub.corezoid.com_simulator_simulator-connect_1.0.7.tar",
+          "bytes": 7485440,
+          "sha256": "a73e9bb29993736ed7501600691e18a7b197ee562b84e4427b4589e7886b45c4",
+          "https": {
+            "url": "https://github.com/corezoid/simulator-desktop-releases/releases/download/components-af5102609c2bb784-linux-amd64/hub.corezoid.com_simulator_simulator-connect_1.0.7.tar"
+          },
+          "torrent": {
+            "url": "https://github.com/corezoid/simulator-desktop-releases/releases/download/components-af5102609c2bb784-linux-amd64/hub.corezoid.com_simulator_simulator-connect_1.0.7.tar.torrent",
+            "name": "hub.corezoid.com_simulator_simulator-connect_1.0.7.tar.torrent",
+            "available": true
+          }
+        },
+        {
+          "ref": "hub.corezoid.com/simulator/usercode:9.3.1",
+          "name": "hub.corezoid.com_simulator_usercode_9.3.1.tar",
+          "bytes": 50800640,
+          "sha256": "3f8d7004664dbc480d9bfec46bf17609b235e88d022948a74093ef7899405b7b",
+          "https": {
+            "url": "https://github.com/corezoid/simulator-desktop-releases/releases/download/components-af5102609c2bb784-linux-amd64/hub.corezoid.com_simulator_usercode_9.3.1.tar"
+          },
+          "torrent": {
+            "url": "https://github.com/corezoid/simulator-desktop-releases/releases/download/components-af5102609c2bb784-linux-amd64/hub.corezoid.com_simulator_usercode_9.3.1.tar.torrent",
+            "name": "hub.corezoid.com_simulator_usercode_9.3.1.tar.torrent",
+            "available": true
+          }
+        }
+      ],
+      "torrent": {
+        "url": null,
+        "available": false
+      }
+    },
+    {
+      "schema": 1,
       "bundleId": "74567a0e98b58d44-linux-arm64",
       "imageSetSha256": "74567a0e98b58d44715233357df77425431869ed69fff328cc9599028ec84eb4",
       "arch": "arm64",
