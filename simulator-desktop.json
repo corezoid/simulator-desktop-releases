@@ -37,64 +37,64 @@
       }
     },
     "linux-x64": {
-      "version": "0.12.149",
-      "downloadUrl": "https://github.com/corezoid/simulator-desktop-releases/releases/download/desktop-v0.12.149/SimulatorDesktop-linux-amd64.deb",
+      "version": "0.12.150",
+      "downloadUrl": "https://github.com/corezoid/simulator-desktop-releases/releases/download/desktop-v0.12.150/SimulatorDesktop-linux-amd64.deb",
       "stableDownloadUrl": "https://github.com/corezoid/simulator-desktop-releases/releases/latest/download/SimulatorDesktop-linux-amd64.deb",
-      "bytes": 152745016,
-      "sha256": "24e9cf84e05b14afd849fc660105c7faba83cb730dc3a0c908e29347060dce7c",
+      "bytes": 152757088,
+      "sha256": "e8fd0ae902b0b98748468f839b2465c5de6b4217a618d002daf550e4828e105f",
       "signature": null,
       "installers": {
         "deb": {
           "name": "SimulatorDesktop-linux-amd64.deb",
-          "url": "https://github.com/corezoid/simulator-desktop-releases/releases/download/desktop-v0.12.149/SimulatorDesktop-linux-amd64.deb",
+          "url": "https://github.com/corezoid/simulator-desktop-releases/releases/download/desktop-v0.12.150/SimulatorDesktop-linux-amd64.deb",
           "stableUrl": "https://github.com/corezoid/simulator-desktop-releases/releases/latest/download/SimulatorDesktop-linux-amd64.deb",
-          "bytes": 152745016,
-          "sha256": "24e9cf84e05b14afd849fc660105c7faba83cb730dc3a0c908e29347060dce7c"
+          "bytes": 152757088,
+          "sha256": "e8fd0ae902b0b98748468f839b2465c5de6b4217a618d002daf550e4828e105f"
         },
         "rpm": {
           "name": "SimulatorDesktop-linux-x86_64.rpm",
-          "url": "https://github.com/corezoid/simulator-desktop-releases/releases/download/desktop-v0.12.149/SimulatorDesktop-linux-x86_64.rpm",
+          "url": "https://github.com/corezoid/simulator-desktop-releases/releases/download/desktop-v0.12.150/SimulatorDesktop-linux-x86_64.rpm",
           "stableUrl": "https://github.com/corezoid/simulator-desktop-releases/releases/latest/download/SimulatorDesktop-linux-x86_64.rpm",
-          "bytes": 152394749,
-          "sha256": "fe91ad8dc37090af899063772ee2de81411fbd98def087e85d3747b6f039a0d9"
+          "bytes": 152414669,
+          "sha256": "b81801569c4f810f244252bb7a04a43c88f043d935e1e2678f50aab7035e80d1"
         },
         "AppImage": {
           "name": "SimulatorDesktop-linux-x86_64.AppImage",
-          "url": "https://github.com/corezoid/simulator-desktop-releases/releases/download/desktop-v0.12.149/SimulatorDesktop-linux-x86_64.AppImage",
+          "url": "https://github.com/corezoid/simulator-desktop-releases/releases/download/desktop-v0.12.150/SimulatorDesktop-linux-x86_64.AppImage",
           "stableUrl": "https://github.com/corezoid/simulator-desktop-releases/releases/latest/download/SimulatorDesktop-linux-x86_64.AppImage",
-          "bytes": 189888127,
-          "sha256": "a8ce9d0733d166cb8fb3f19c10af10685a9502ce1343992d9575add3728aaeba"
+          "bytes": 189896214,
+          "sha256": "6940832f900e8ca85019a74bc9554fd3586f264d3d6a1460a1214b8bcd4b7f00"
         }
       }
     },
     "linux-arm64": {
-      "version": "0.12.149",
-      "downloadUrl": "https://github.com/corezoid/simulator-desktop-releases/releases/download/desktop-v0.12.149/SimulatorDesktop-linux-arm64.deb",
+      "version": "0.12.150",
+      "downloadUrl": "https://github.com/corezoid/simulator-desktop-releases/releases/download/desktop-v0.12.150/SimulatorDesktop-linux-arm64.deb",
       "stableDownloadUrl": "https://github.com/corezoid/simulator-desktop-releases/releases/latest/download/SimulatorDesktop-linux-arm64.deb",
-      "bytes": 141357722,
-      "sha256": "ad5efe5181f72c9ec50cf1447d32611f0c6e84b87559bddfd13ea55ec83a6917",
+      "bytes": 141334596,
+      "sha256": "fe616324116e05533295791bd7e34bf6269ff862de3a697e7f76d3ec863d4064",
       "signature": null,
       "installers": {
         "deb": {
           "name": "SimulatorDesktop-linux-arm64.deb",
-          "url": "https://github.com/corezoid/simulator-desktop-releases/releases/download/desktop-v0.12.149/SimulatorDesktop-linux-arm64.deb",
+          "url": "https://github.com/corezoid/simulator-desktop-releases/releases/download/desktop-v0.12.150/SimulatorDesktop-linux-arm64.deb",
           "stableUrl": "https://github.com/corezoid/simulator-desktop-releases/releases/latest/download/SimulatorDesktop-linux-arm64.deb",
-          "bytes": 141357722,
-          "sha256": "ad5efe5181f72c9ec50cf1447d32611f0c6e84b87559bddfd13ea55ec83a6917"
+          "bytes": 141334596,
+          "sha256": "fe616324116e05533295791bd7e34bf6269ff862de3a697e7f76d3ec863d4064"
         },
         "rpm": {
           "name": "SimulatorDesktop-linux-aarch64.rpm",
-          "url": "https://github.com/corezoid/simulator-desktop-releases/releases/download/desktop-v0.12.149/SimulatorDesktop-linux-aarch64.rpm",
+          "url": "https://github.com/corezoid/simulator-desktop-releases/releases/download/desktop-v0.12.150/SimulatorDesktop-linux-aarch64.rpm",
           "stableUrl": "https://github.com/corezoid/simulator-desktop-releases/releases/latest/download/SimulatorDesktop-linux-aarch64.rpm",
-          "bytes": 141156521,
-          "sha256": "2994d6a4ece43a2d4f2f78817ac2d2b18c403fdb5533650e27841209be873d9a"
+          "bytes": 141160553,
+          "sha256": "4916ed3a1f8880f9f7e20128336eca6b5caf98a799d10bff5659d4adb0e00f4a"
         },
         "AppImage": {
           "name": "SimulatorDesktop-linux-arm64.AppImage",
-          "url": "https://github.com/corezoid/simulator-desktop-releases/releases/download/desktop-v0.12.149/SimulatorDesktop-linux-arm64.AppImage",
+          "url": "https://github.com/corezoid/simulator-desktop-releases/releases/download/desktop-v0.12.150/SimulatorDesktop-linux-arm64.AppImage",
           "stableUrl": "https://github.com/corezoid/simulator-desktop-releases/releases/latest/download/SimulatorDesktop-linux-arm64.AppImage",
-          "bytes": 183732425,
-          "sha256": "94b0be8d6e1d144d13683acf83eedcfef9cd8898e786e74921aab61456223d8a"
+          "bytes": 183744715,
+          "sha256": "25783bc685ff3b510ef949017f563b3501c3af839e5fd29e5086b2c37ea7059c"
         }
       }
     },
@@ -133,7 +133,7 @@
       }
     }
   },
-  "latestVersion": "0.12.149",
-  "notesUrl": "https://github.com/corezoid/simulator-desktop-releases/releases/tag/desktop-v0.12.149",
-  "publishedAt": "2026-12-23T14:18:50Z"
+  "latestVersion": "0.12.150",
+  "notesUrl": "https://github.com/corezoid/simulator-desktop-releases/releases/tag/desktop-v0.12.150",
+  "publishedAt": "2026-12-28T11:31:04Z"
 }
