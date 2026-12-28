@@ -17,11 +17,11 @@
       "sha256": "03a521a1bccf9e6c0a472883210bb275f9de4a7effde1c1ee4dd9eb3ee035913"
     },
     "linux-x64": {
-      "version": "0.1.19",
-      "tag": "agent-v0.1.19",
-      "downloadUrl": "https://github.com/corezoid/simulator-desktop-releases/releases/download/agent-v0.1.19/AI-Cascade-linux-x64.tar.gz",
-      "bytes": 13158523,
-      "sha256": "04ce5b95da50febf0b6f689604fa1e26a6d4537f83d7d13c64a9b3c0838bac48"
+      "version": "0.1.20",
+      "tag": "agent-v0.1.20",
+      "downloadUrl": "https://github.com/corezoid/simulator-desktop-releases/releases/download/agent-v0.1.20/AI-Cascade-linux-x64.tar.gz",
+      "bytes": 13158759,
+      "sha256": "f084e6cc639f57a31312c8201b0c1640e7192aeb44e91595677a7320ca3274bf"
     },
     "win32-arm64": {
       "version": "0.1.20",
