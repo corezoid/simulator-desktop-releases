@@ -24,18 +24,18 @@
       "sha256": "a694875d5ae400d8dca8b62cef0c82d82d0f23ca7111c8688b7d98cef961f5ed"
     },
     "win32-arm64": {
-      "version": "0.1.21",
-      "tag": "agent-v0.1.21",
-      "downloadUrl": "https://github.com/corezoid/simulator-desktop-releases/releases/download/agent-v0.1.21/AI-Cascade-win-arm64.zip",
-      "bytes": 11316226,
-      "sha256": "82685044c0603470f1c7ecaefb3cdd5b4e6db060324a659efe9258f3c24494e2"
+      "version": "0.1.22",
+      "tag": "agent-v0.1.22",
+      "downloadUrl": "https://github.com/corezoid/simulator-desktop-releases/releases/download/agent-v0.1.22/AI-Cascade-win-arm64.zip",
+      "bytes": 11320963,
+      "sha256": "3e52e6f13cfa0ed746781c240cbb0fc6e4e26e00dd00582b8478eda2bf182134"
     },
     "win32-x64": {
-      "version": "0.1.21",
-      "tag": "agent-v0.1.21",
-      "downloadUrl": "https://github.com/corezoid/simulator-desktop-releases/releases/download/agent-v0.1.21/AI-Cascade-win-x64.zip",
-      "bytes": 12191601,
-      "sha256": "c7fc77b02490a7f39b734e0a241aa8add11390e2b859b6ce598f58151f615317"
+      "version": "0.1.22",
+      "tag": "agent-v0.1.22",
+      "downloadUrl": "https://github.com/corezoid/simulator-desktop-releases/releases/download/agent-v0.1.22/AI-Cascade-win-x64.zip",
+      "bytes": 12199262,
+      "sha256": "35e81c199d675423370c34ed550bbd4657337af9d125cd22762ebdfe288cf27e"
     }
   }
 }
