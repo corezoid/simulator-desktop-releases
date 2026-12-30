@@ -3,18 +3,18 @@
   "app": "ai-cascade-agent",
   "platforms": {
     "darwin-arm64": {
-      "version": "0.1.22",
-      "tag": "agent-v0.1.22",
-      "downloadUrl": "https://github.com/corezoid/simulator-desktop-releases/releases/download/agent-v0.1.22/AI-Cascade-mac-arm64.zip",
-      "bytes": 11313874,
-      "sha256": "2b966c6bbfb78f4ea4c6995977d66a1fb90988029c496d78be0ea3e3c6109beb"
+      "version": "0.1.23",
+      "tag": "agent-v0.1.23",
+      "downloadUrl": "https://github.com/corezoid/simulator-desktop-releases/releases/download/agent-v0.1.23/AI-Cascade-mac-arm64.zip",
+      "bytes": 11318791,
+      "sha256": "2773567b92e8607e3a31af90684734a3b065b6dacc121000f944e093e283a2e0"
     },
     "darwin-x64": {
-      "version": "0.1.22",
-      "tag": "agent-v0.1.22",
-      "downloadUrl": "https://github.com/corezoid/simulator-desktop-releases/releases/download/agent-v0.1.22/AI-Cascade-mac-x64.zip",
-      "bytes": 12447971,
-      "sha256": "69006c2a646870df142dd2141a47e7315a149c85325cfdd9f168806fffb51728"
+      "version": "0.1.23",
+      "tag": "agent-v0.1.23",
+      "downloadUrl": "https://github.com/corezoid/simulator-desktop-releases/releases/download/agent-v0.1.23/AI-Cascade-mac-x64.zip",
+      "bytes": 12453144,
+      "sha256": "9804b0b0945f06730f43695b54cafa7796e05ef27553b2c01ddb655cb67c46ce"
     },
     "linux-x64": {
       "version": "0.1.22",
