@@ -99,41 +99,41 @@
       }
     },
     "darwin-x64": {
-      "version": "0.12.152",
-      "downloadUrl": "https://github.com/corezoid/simulator-desktop-releases/releases/download/desktop-v0.12.152/SimulatorDesktop-mac-x64.dmg",
+      "version": "0.12.153",
+      "downloadUrl": "https://github.com/corezoid/simulator-desktop-releases/releases/download/desktop-v0.12.153/SimulatorDesktop-mac-x64.dmg",
       "stableDownloadUrl": "https://github.com/corezoid/simulator-desktop-releases/releases/latest/download/SimulatorDesktop-mac-x64.dmg",
-      "bytes": 643248634,
-      "sha256": "80d28dafe571948455c06cd35831fe71f72579d7b2c2146287364b07a80c2715",
+      "bytes": 643227820,
+      "sha256": "413a1bcc46adaf940f05d6411adc03fe1d77298e7556c0e95e8374f7bcea8405",
       "signature": null,
       "installers": {
         "dmg": {
           "name": "SimulatorDesktop-mac-x64.dmg",
-          "url": "https://github.com/corezoid/simulator-desktop-releases/releases/download/desktop-v0.12.152/SimulatorDesktop-mac-x64.dmg",
+          "url": "https://github.com/corezoid/simulator-desktop-releases/releases/download/desktop-v0.12.153/SimulatorDesktop-mac-x64.dmg",
           "stableUrl": "https://github.com/corezoid/simulator-desktop-releases/releases/latest/download/SimulatorDesktop-mac-x64.dmg",
-          "bytes": 643248634,
-          "sha256": "80d28dafe571948455c06cd35831fe71f72579d7b2c2146287364b07a80c2715"
+          "bytes": 643227820,
+          "sha256": "413a1bcc46adaf940f05d6411adc03fe1d77298e7556c0e95e8374f7bcea8405"
         }
       }
     },
     "darwin-arm64": {
-      "version": "0.12.152",
-      "downloadUrl": "https://github.com/corezoid/simulator-desktop-releases/releases/download/desktop-v0.12.152/SimulatorDesktop-mac-arm64.dmg",
+      "version": "0.12.153",
+      "downloadUrl": "https://github.com/corezoid/simulator-desktop-releases/releases/download/desktop-v0.12.153/SimulatorDesktop-mac-arm64.dmg",
       "stableDownloadUrl": "https://github.com/corezoid/simulator-desktop-releases/releases/latest/download/SimulatorDesktop-mac-arm64.dmg",
-      "bytes": 618333479,
-      "sha256": "ba624807154ffed32b8809a565317d1574a528fc7ab03223e1e33174e7afa9bb",
+      "bytes": 618391200,
+      "sha256": "e2b4d2cc3fcb667f271b664862daa578cf5e1b26aa42da60dfc738ea719eeb36",
       "signature": null,
       "installers": {
         "dmg": {
           "name": "SimulatorDesktop-mac-arm64.dmg",
-          "url": "https://github.com/corezoid/simulator-desktop-releases/releases/download/desktop-v0.12.152/SimulatorDesktop-mac-arm64.dmg",
+          "url": "https://github.com/corezoid/simulator-desktop-releases/releases/download/desktop-v0.12.153/SimulatorDesktop-mac-arm64.dmg",
           "stableUrl": "https://github.com/corezoid/simulator-desktop-releases/releases/latest/download/SimulatorDesktop-mac-arm64.dmg",
-          "bytes": 618333479,
-          "sha256": "ba624807154ffed32b8809a565317d1574a528fc7ab03223e1e33174e7afa9bb"
+          "bytes": 618391200,
+          "sha256": "e2b4d2cc3fcb667f271b664862daa578cf5e1b26aa42da60dfc738ea719eeb36"
         }
       }
     }
   },
   "latestVersion": "0.12.153",
   "notesUrl": "https://github.com/corezoid/simulator-desktop-releases/releases/tag/desktop-v0.12.153",
-  "publishedAt": "2026-12-31T09:48:54Z"
+  "publishedAt": "2026-12-31T10:35:16Z"
 }
